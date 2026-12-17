@@ -1,4 +1,4 @@
-"""Last Christmas cookie excuse, first draft after team review.
+"""Last Christmas cookie excuse, revised after team review.
 
 The brief puts the excuse first, so the line frames eating the
 cookie as a public service: one cookie left means a family fight.
